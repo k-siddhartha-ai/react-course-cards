@@ -1,21 +1,66 @@
 
-/* apply style for a class(.) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-.navbar{
-  padding: 20px 30px 20px 20px;
-  background-color: black;
-  color: aliceblue;
-  justify-content: center;
-  display: flex;
-  align-items: center;
-  box-shadow: 3px 2px 8px black;
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 3px 2px 8px black;
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.counter {
+    padding: 10px;
+}
+
+.counter h1 {
+    margin-bottom: 10px;
+}
+
+.counter h2 {
+    margin-bottom: 10px;
+}
+
+.counter button {
+    padding: 6px 12px;
+    margin-right: 8px;
+    cursor: pointer;
+    color:white;
 
 }
 
-/* Using universal selector(*) to remove top margin default white space */
-
-*{
-  margin:0px;
+.course-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
 }
 
 .card {
@@ -24,46 +69,32 @@
     border-radius: 15px;
     box-shadow: 0 4px 13px black;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
-
-
-
-.card:hover{
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px black;
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px black;
 }
 
-.card img{
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 12px;
-
-}
-.card h2{
-  font-size:18px;
-  margin:10px 0;
-}
-.card p{
-  font-size:16px;
-  color:rgba(0, 0, 0, 0.703);
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
-.container{
-  padding: 30px;
-  flex-direction:row;
-  justify-content: center;
-  gap: 20px;
-  display:flex;
-  flex-wrap: wrap;
+.card h2 {
+    font-size: 18px;
+    margin: 10px 0;
 }
 
-.card h4{
-  padding:10px;
-  font-size: 18px;
-  color:#555;
+.card p {
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.703);
 }
 
-
+.card h4 {
+    padding: 10px;
+    font-size: 18px;
+    color: #555;
+}

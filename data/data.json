@@ -1,0 +1,25 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "name": "python",
+            "description": "Learn python from scratch",
+            "price": 99,
+            "image":"/images/python.webp"
+        },
+        {
+            "id": 2,
+            "name": "java",
+            "description": "Learn java full course",
+            "price": 299,
+            "image":"/images/java.webp"
+        },
+        {
+            "id": 3,
+            "name": "html",
+            "description": "Learn HTML complete course from scratch",
+            "price": 599,
+            "image":"/images/html.webp"
+        }
+    ]
+}
